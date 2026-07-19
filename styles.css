@@ -29,8 +29,6 @@ body {
   color: var(--ink);
   font-family: var(--font-body);
   line-height: 1.55;
-  background-image: radial-gradient(circle at 1px 1px, rgba(240, 246, 255, 0.06) 1px, transparent 0);
-  background-size: 28px 28px;
 }
 
 a {
@@ -81,13 +79,7 @@ textarea {
   color: var(--ink);
 }
 
-.brand .dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: var(--lime);
-  box-shadow: 0 0 14px var(--lime);
-}
+
 
 .main-nav {
   display: flex;
@@ -121,8 +113,9 @@ textarea {
 }
 
 .btn:hover {
-  box-shadow: 0 0 26px rgba(126, 247, 196, 0.45);
-  transform: translateY(-2px);
+  transform: translateY(-1px);
+  background: #6be3b1; /* slightly darker/more solid lime */
+  border-color: #6be3b1;
 }
 
 .btn.ghost {
@@ -144,17 +137,7 @@ textarea {
   overflow: hidden;
 }
 
-.hero::before {
-  content: "";
-  position: absolute;
-  top: -180px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 900px;
-  height: 500px;
-  background: radial-gradient(closest-side, rgba(126, 247, 196, 0.18), transparent);
-  z-index: -1;
-}
+
 
 .hero-grid {
   display: grid;
@@ -164,16 +147,11 @@ textarea {
 }
 
 .hero-tag {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 7px 14px;
-  border: 1px solid var(--line);
-  border-radius: 99px;
+  display: block;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: 12.5px;
   color: var(--lime);
-  margin-bottom: 24px;
+  margin-bottom: 20px;
 }
 
 .hero h1 {
@@ -205,7 +183,7 @@ textarea {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   overflow: hidden;
-  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
 }
 
 .console-bar {
@@ -586,7 +564,7 @@ textarea {
   display: block;
   height: 100%;
   width: var(--w);
-  background: linear-gradient(90deg, var(--lime), var(--violet));
+  background: var(--lime);
 }
 
 /* ---- reveal ---- */
